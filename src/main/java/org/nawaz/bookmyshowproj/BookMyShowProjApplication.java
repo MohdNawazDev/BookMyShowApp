@@ -6,8 +6,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class BookMyShowProjApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(BookMyShowProjApplication.class, args);
-	}
+    public static void main(String[] args) {
+        SpringApplication.run(BookMyShowProjApplication.class, args);
+    }
 
 }

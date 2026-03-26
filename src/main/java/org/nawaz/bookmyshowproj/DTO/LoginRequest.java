@@ -10,11 +10,10 @@ import java.util.List;
 @Getter
 @Setter
 @AllArgsConstructor @NoArgsConstructor
-public class BookingRequest {
+public class LoginRequest {
     
-    private Long userId;
-    private Long showId;
-    private List<Long> seatId;
+    private String email;
+    private String password;
 
 }
 

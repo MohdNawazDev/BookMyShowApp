@@ -8,12 +8,12 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 @Entity
-@Table(name = "Bookings")
+@Table(name = "bookings")
 @Getter
 @Setter
 @NoArgsConstructor @AllArgsConstructor
 @Builder
-public class Boorking {
+public class Booking {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -28,7 +28,7 @@ public class Boorking {
     private Show show;
 
 
-    @ManyToOne
+    @ManyToMany
     @JoinTable(
             //relationship between booking table and seat
             name = "booking_seat",

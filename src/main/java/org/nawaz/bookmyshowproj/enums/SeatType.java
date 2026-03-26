@@ -1,4 +1,7 @@
 package org.nawaz.bookmyshowproj.enums;
 
-public class SeatType {
+public enum SeatType {
+    REGULAR,
+    PREMIUM,
+    VIP
 }
